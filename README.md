@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi 👋 I'm Shweta Soni
 
-<!--
-**shweta-soni-dev/shweta-soni-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌸 Junior Software Developer | Java | MySQL | HTML | CSS  
+👩‍💻 Passionate Learner | Career Restart | Tech Enthusiast
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💼 About Me
+
+I am a Computer Engineering graduate with hands-on experience in Java, MySQL, and frontend development.
+
+After a career break for family responsibilities, I am now actively rebuilding my career and working on real-world projects.
+
+I am motivated, detail-oriented, and eager to grow in the IT industry.
+
+---
+
+## 🛠️ Skills
+
+- 💻 Programming: Java, Basic Python  
+- 🗄️ Database: MySQL, SQL  
+- 🌐 Web: HTML, CSS  
+- 🔧 Tools: Git, GitHub, VS Code
+
+---
+
+## 📂 Projects
+
+🔹 Inventory Management System (Java + MySQL)  
+🔹 Calculator Application (Java)  
+🔹 More projects coming soon...
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Java  
+- SQL Optimization  
+- Full Stack Development  
+- Data Science Basics
+
+---
+
+## 📫 Contact Me
+
+💼 GitHub: https://github.com/shweta-soni-dev
+
+---
+
+⭐ Thank you for visiting my profile!
